@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Club Registration</title>
+    <link rel="icon" href="../images/king.png" type="image/png">
+<link rel="stylesheet" href="../css/style.css">
+
+
+</head>
+
+<body>
+    <header>
+        <!-- Main title of the page -->
+        <h1>Chess Club Registration</h1>
+    </header>
+    <main>
+        <form action="thanks.html" method="post" enctype="multipart/form-data" aria-label="Registration form">
+            <!--First fieldset for Personal info -->
+            <fieldset>
+                <legend>Personal info</legend>
+                <div>
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" name="fullname" required minlength="3" autofocus>
+
+                </div>
+                <div>
+                    <label for="email">Email :</label>
+                    <input type="email" name="email" id="email" placeholder="e.g. name@example.com" required
+                        autocomplete="email">
+                </div>
+                <div>
+                    <label for="password">Password :</label>
+                    <input type="password" name="password" id="password" minlength="8" required>
+
+                </div>
+                <div>
+                    <label for="phone"> Phone :</label>
+                    <input type="tel" name="phone" id="phone" pattern="[0-9]{10}" title="10 digits only">
+
+                </div>
+            </fieldset>
+            <fieldset>
+                <!--Second fieldset for details-->
+                <legend>Details :</legend>
+                <div>
+                    <label for="age">Age :</label>
+                    <input type="number" name="age" id="age" min="10" max="30">
+                </div>
+                <div>
+                    <label for="birthday">Birthday :</label>
+                    <input type="date" name="birthday" id="birthday" max="2026-11-27">
+                </div>
+                <div>
+                    <label for="skill">Skill level :</label>
+                    <input type="range" name="skill" id="skill" min="2" max="10" value="5">
+                </div>
+                <div>
+                    <label for="color">Favorite color :</label>
+                    <input type="color" name="color" id="color" value="#ff0000">
+
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Preferences :</legend>
+                <div>
+                    <p>Your level:</p>
+                    <input type="radio" id="beginner" name="level" value="beginner" checked required>
+                    <label for="beginner">Beginner</label>
+                    <input type="radio" id="intermediat" name="level" value="intermediat">
+                    <label for="intermediat">Intermediat</label>
+                    <input type="radio" id="advanced" name="level" value="advanced">
+                    <label for="advanced">Advanced</label>
+                </div>
+                <div>
+                    <p>Best Time :</p>
+                    <input type="checkbox" id="morning" name="time" value="morning">
+                    <label for="morning">Morning</label>
+                    <input type="checkbox" id="afternoon" name="time" value="afternoon">
+                    <label for="afternoon">Afternoon</label>
+                    <input type="checkbox" name="time" id="evening" value="evening">
+                    <label for="evening">Evening</label>
+                </div>
+            </fieldset>
+            <div>
+                <label for="country"> Country :</label>
+                <select name="country" id="country">
+                    <option value="">choose your country</option>
+                    <optgroup label="Asia">
+                        <option value="sy" selected>Syria</option>
+                        <option value="le">Lebanon</option>
+                    </optgroup>
+                    <optgroup label="Europe">
+                        <option value="sp">Spain</option>
+                        <option value="en">England</option>
+                    </optgroup>
+                </select>
+            </div>
+            <div>
+                <label for="opening">Favorite opening:</label>
+                <input list="openings" id="opening" name="opening">
+                <datalist id="openings">
+                    <option value="Sicilian Defense">
+                    <option value="Italian Game">
+                    <option value="Queen's Gambit">
+                </datalist>
+            </div>
+            <div>
+                <label for="img">Add a Photo :</label>
+                <input type="file" name="img" id="img" accept="image/*">
+            </div>
+            <div>
+                <label for="message">Comment:</label>
+                <textarea id="message" name="message" rows="5" cols="40" placeholder="Your comments"></textarea>
+
+            </div>
+            <div>
+                <label for="agree">I agree the rules </label>
+                <input type="checkbox" name="agree" id="agree" required>
+            </div>
+            <div>
+                <!-- Hidden field: not shown to the visitor -->
+                <input type="hidden" name="form-id" value="event-2026">
+
+            </div>
+            <div>
+                <label for="club">Club :</label>
+                <input type="text" name="club" id="club" value="Damascus Chess Club" readonly>
+            </div>
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sahf</p>
+        <p><a href="../index.html">Back to Home</a></p>
+    </footer>
+</body>
+
+</html>

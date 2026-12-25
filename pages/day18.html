@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Event Form</title>
+</head>
+
+<body>
+    <!-- Main title of the page -->
+    <h1>Chess Event Form</h1>
+
+    <form action="thanks.html" method="post" enctype="multipart/form-data">
+        <div>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="5" max="99">
+        </div>
+        <div>
+            <label for="skill"> Skill level :</label>
+            <input type="range" name="skill" id="skill" min="1" max="10" value="5">
+        </div>
+        <div>
+            <label for="birthday">Birthday:</label>
+            <input type="date" id="birthday" name="birthday" max="2026-11-26">
+        </div>
+        <div>
+            <label for="match-time">Match time:</label>
+            <input type="datetime-local" id="match-time" name="match-time">
+        </div>
+        <div>
+            <label for="color">Favorite color :</label>
+            <input type="color" name="color" id="color" value="#ff0000">
+
+        </div>
+        <div>
+            <label for="profile">Profile Photo :</label>
+            <input type="file" name="profile-photo" id="profile" accept="image/*">
+
+        </div>
+        <div>
+            <label for="record">Game Records :</label>
+            <input type="file" name="record" id="record" accept=".pdf" multiple>
+        </div>
+        <div>
+             <!-- Hidden field: not shown to the visitor -->
+            <input type="hidden" name="form-id" value="event-2026">
+
+        </div>
+        <div>
+            <label for="email">Email :</label>
+            <input type="email" name="email" id="email" autocomplete="email">
+        </div>
+        <button type="submit">Send</button>
+        <button type="reset">Clear</button>
+    </form>
+
+    <p><a href="../index.html">Back to Home</a></p>
+</body>
+
+</html>
